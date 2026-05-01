@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Iron Sentinel",
+        "unitType": "Armored",
+        "movement": 5,
+        "strength": 150,
+        "cost": 425,
+        "uniqueTo": "Iron Covenant",
+        "replaces": "Warrior",
+        "promotions": ["Morale", "Amphibious Systems", "March"],
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "Never appears as a Barbarian unit"
+        ],
+        "attackSound": "gdrAttack"
+    }
+]

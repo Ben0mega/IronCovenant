@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Iron Covenant",
+        "leaderName": "The Arbiter",
+        "uniqueName": "The Last Sentinel",
+        "uniques": [
+            "Cannot build [Military] units",
+            "Cannot build [Settler] units",
+            "Enables embarkation for land units",
+            "Enables [Iron Sentinel] units to enter ocean tiles",
+            "[1] free [Iron Sentinel] units appear <upon founding a city>"
+        ],
+        "outerColor": [30, 30, 30],
+        "innerColor": [200, 50, 30],
+        "startIntroPart1": "You are the Arbiter of the Iron Covenant, a civilization that has mastered the pinnacle of mechanical warfare. Your people have long abandoned the raising of armies and the founding of new settlements — they need neither. For they have created the ultimate weapon: the Iron Sentinel.",
+        "startIntroPart2": "Guide your people wisely, Arbiter. You cannot forge armies or found new cities once your capital is established. Your empire grows only through conquest. Protect your Iron Sentinel at all costs — when it falls, your civilization's hope for expansion falls with it.",
+        "declaringWar": "The Iron Sentinel marches. Prepare your defenses, for they will not hold.",
+        "attacked": "You dare strike at the Iron Covenant? The Sentinel will answer this aggression.",
+        "defeated": "The Sentinel has fallen... without it, we have nothing left to offer the world.",
+        "introduction": "I am the Arbiter of the Iron Covenant. We come in peace — for now.",
+        "neutralHello": "The Iron Covenant watches all.",
+        "hateHello": "Do not mistake our restraint for weakness.",
+        "tradeRequest": "Perhaps there is mutual benefit to be found, without the need for war.",
+        "cities": [
+            "Covenant Prime", "Iron Keep", "The Foundry", "Sentinel Watch",
+            "Forge Gate", "Bastion's Rest", "Clockwork Hold", "The Crucible",
+            "Ironhaven", "Steelport", "Gearholm", "The Anvil",
+            "Cogsworth", "Vaultspire", "Mechanism", "Irongate",
+            "The Piston", "Cinder Hold", "Steamwall", "Burnholm"
+        ]
+    }
+]
